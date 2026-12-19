@@ -131,3 +131,9 @@ all.config
 
 # Kdevelop4
 *.kdev4
+
+boot.img
+new-boot.img
+out/
+repack/
+toolchain/
