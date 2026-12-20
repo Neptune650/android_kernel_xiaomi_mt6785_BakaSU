@@ -136,4 +136,3 @@ boot.img
 new-boot.img
 out/
 repack/
-toolchain/
