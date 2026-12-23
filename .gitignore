@@ -137,3 +137,4 @@ new-boot.img
 out/
 repack/
 *.orig
+*.bak

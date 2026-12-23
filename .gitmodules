@@ -1,6 +1,6 @@
 [submodule "KernelSU"]
 	path = KernelSU
-	url = https://github.com/Baka-SU/BakaSU
+	url = https://github.com/Neptune650/BakaSU-Lineage_Hide
 [submodule "toolchain"]
 	path = toolchain
 	url = https://github.com/LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b
